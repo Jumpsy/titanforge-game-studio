@@ -1,0 +1,15 @@
+gates:
+  - concept_original
+  - scope_matches_goal
+  - gdd_matches_build
+  - compiles_zero_errors_dev_and_shipping
+  - core_loop_fully_completable
+  - no_blocker_bugs
+  - regression_suite_passes
+  - save_load_tested
+  - performance_budget_met
+  - accessibility_audit_passes
+  - clean_machine_install_test_passes
+  - every_asset_has_provenance
+  - steam_build_and_store_page_complete
+  - final_playtest_report_approved

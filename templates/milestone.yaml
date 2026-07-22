@@ -1,0 +1,23 @@
+# production/state.json is the live version of this; this is the schema.
+current_milestone: concept
+milestones:
+  - name: concept
+    status: pending # pending | in_progress | gated | done
+  - name: grey_box
+    status: pending
+  - name: core_mechanic
+    status: pending
+  - name: asset_pass
+    status: pending
+  - name: ai_enemies
+    status: pending
+  - name: audio_vfx
+    status: pending
+  - name: ui_accessibility
+    status: pending
+  - name: performance
+    status: pending
+  - name: qa_automation
+    status: pending
+  - name: packaging_steam
+    status: pending

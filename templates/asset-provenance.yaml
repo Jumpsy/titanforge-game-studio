@@ -1,0 +1,19 @@
+asset_id:
+source_method: search | purchase | generate | procedural
+source: # e.g. polyhaven, sketchfab, hyper3d, owned, blender-procedural
+source_url:
+license:
+commercial_use: true | false
+attribution_required: true | false
+generation_model: # null if not AI-generated
+modified: true | false
+visual_review:
+  silhouette:
+  proportions:
+  material_realism:
+  texture_consistency:
+  construction_believability:
+  in_game_appearance:
+  originality:
+  overall:
+approved_for_shipping: true | false

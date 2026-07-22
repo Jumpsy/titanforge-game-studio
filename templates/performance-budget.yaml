@@ -1,0 +1,9 @@
+minimum_hardware:
+  resolution: 1920x1080
+  target_fps: 60
+  frame_time_p95_ms: 16.67
+  frame_time_p99_ms: 22
+  maximum_memory_gb: 8
+  maximum_vram_gb: 6
+  maximum_initial_load_seconds: 20
+  maximum_streaming_hitch_ms: 50
